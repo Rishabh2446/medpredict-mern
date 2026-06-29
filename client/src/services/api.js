@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: "https://medpredict-mern.onrender.com",
+    baseURL: "https://medpredict-mern.onrender.com/api",
 });
 
 // Add JWT automatically
