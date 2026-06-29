@@ -100,7 +100,7 @@ function Profile() {
               <div className="relative group mb-4">
                 <div className="absolute inset-0 bg-blue-100 rounded-full blur-md opacity-50 group-hover:opacity-75 transition-opacity" />
                 <img
-                  src={user.profileImage ? `http://localhost:5000/${user.profileImage}` : "https://via.placeholder.com/150"}
+                  src={user.profileImage ? `https://medpredict-mern.onrender.com/${user.profileImage}` : "https://via.placeholder.com/150"}
                   alt="Profile"
                   className="relative w-40 h-40 rounded-full object-cover border-4 border-white shadow-md ring-4 ring-blue-500/20"
                 />
