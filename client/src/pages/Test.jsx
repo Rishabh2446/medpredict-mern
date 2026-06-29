@@ -55,6 +55,15 @@ function Test() {
       try {
         const response = await getProfile();
         setUser(response.data.user);
+
+        if (response.data.user.gender !== "Female") {
+          toast.error(
+            "Pregnancy risk assessment is available only for female patients."
+          );
+
+          navigate("/profile");
+          return;
+        }
       } catch (error) {
         console.error(error);
         toast.error("Session expired. Please log in again.");
@@ -166,6 +175,7 @@ function Test() {
       </div>
     );
   }
+
 
   return (
     <div className="min-h-screen bg-slate-50/50 p-4 sm:p-8 text-slate-800 antialiased selection:bg-blue-500 selection:text-white">
